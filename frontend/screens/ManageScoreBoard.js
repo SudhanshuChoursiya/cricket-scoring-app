@@ -731,8 +731,7 @@ const ManageScoreBoardScreen = ({ navigation, route }) => {
                                 )}
 
                             {
-                                //matchDetails?.matchStatus === "completed" &&
-                                isMatchResultReady && (
+                                 isMatchResultReady && (
                                     <View style={styles.match_status_wrapper}>
                                         <Text style={styles.match_status}>
                                             {matchDetails.matchResult.status ===

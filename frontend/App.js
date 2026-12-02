@@ -23,6 +23,11 @@ import robotoBold from "./assets/Roboto-Bold.ttf";
 import poppinsBold from "./assets/Poppins-Bold.ttf";
 import latoBold from "./assets/Lato-Bold.ttf";
 import blinkerBold from "./assets/Blinker-Bold.ttf";
+import interRegular from "./assets/Inter_18pt-Regular.ttf";
+import interMedium from "./assets/Inter_18pt-Medium.ttf";
+import interSemiBold from "./assets/Inter_18pt-SemiBold.ttf";
+import interBold from "./assets/Inter_18pt-Bold.ttf";
+
 
 import { NavigationContainer, useRoute } from "@react-navigation/native";
 import { createBottomTabNavigator } from "@react-navigation/bottom-tabs";
@@ -52,6 +57,7 @@ import TossScreen from "./screens/TossScreen.js";
 import InitialPlayersAssignScreen from "./screens/InitialPlayersAssignScreen.js";
 import SelectInitialPlayerScreen from "./screens/SelectInitialPlayerScreen.js";
 import ManageScoreBoardScreen from "./screens/ManageScoreBoard.js";
+import MatchScorecardScreen from "./screens/MatchScorecardScreen.js";
 import SelectNewBowler from "./screens/SelectNewBowler.js";
 import SelectNewBatsman from "./screens/SelectNewBatsman.js";
 import CaughtOutFielderAssign from "./screens/CaughtOutFielderAssign.js";
@@ -166,6 +172,10 @@ function StackNavigator() {
                 name="manage-scoreboard"
                 component={ManageScoreBoardScreen}
             />
+          <Stack.Screen
+  name="match-scorecard"
+  component={MatchScorecardScreen}
+/>
             <Stack.Screen
                 name="select-new-bowler"
                 component={SelectNewBowler}
@@ -284,7 +294,12 @@ export const Layout = () => {
         kittenBold,
         poppinsBold,
         latoBold,
-        blinkerBold
+        blinkerBold,
+      interRegular,
+      interMedium,
+      interSemiBold,
+      interBold,
+      
     });
 
     const dispatch = useDispatch();

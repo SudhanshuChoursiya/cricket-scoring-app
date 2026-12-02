@@ -7,8 +7,8 @@ const LoadingSpinner = ({ isLoading, spinnerColor, spinnerSize }) => {
         <View style={styles.loading_spinner_wrapper}>
             <Spinner
                 isLoading={isLoading ? isLoading : true}
-                spinnerColor={spinnerColor ? spinnerColor : "#2c3e50"}
-                spinnerSize={spinnerSize ? spinnerSize : normalize(80)}
+                spinnerColor={spinnerColor ? spinnerColor : "#E21F26"}
+                spinnerSize={spinnerSize ? spinnerSize : normalize(65)}
             />
         </View>
     );

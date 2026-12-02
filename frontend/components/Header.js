@@ -13,7 +13,7 @@ import { useDispatch } from "react-redux";
 import { openModal } from "../redux/modalSlice.js";
 import { useNavigation } from "@react-navigation/native";
 import Icon from "react-native-vector-icons/MaterialIcons";
-import appLogo from "../assets/app_icon.png";
+
 import { normalize, normalizeVertical } from "../utils/responsive.js";
 
 const Header = ({ activeTab }) => {
@@ -49,7 +49,7 @@ const Header = ({ activeTab }) => {
                     <Image
                         style={styles.app_logo}
                         resizeMode="cover"
-                        source={appLogo}
+                        source={require('../assets/cricscore-header.png')}
                     />
                     <Text style={styles.app_logo_title}>CricScore</Text>
                 </View>
@@ -85,8 +85,8 @@ const styles = StyleSheet.create({
         alignItems: "center"
     },
     app_logo: {
-        height: normalize(42),
-        width: normalize(42),
+        height: normalize(40),
+        width: normalize(40),
     },
     app_logo_title: {
         color: "#f1f1f1",

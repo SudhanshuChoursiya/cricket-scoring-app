@@ -1,3 +1,5 @@
+import moment from "moment";
+
 export const ellipsize = (text, maxLength) => {
   if (!text || !maxLength) return text;
 
@@ -31,4 +33,29 @@ export const getOverTimelineExtrasLabel = timeLine => {
   if (timeLine.isLegBye) return "LB";
   if (timeLine.isBye) return "BY";
   return null;
+};
+
+export const formatTeamName = text => {
+    if (!text) return "";
+
+    return text
+        .split(/\s+/)
+        .map(word => {
+            if (/^\d+$/.test(word)) {
+                // word is only digits, return the whole number as is
+                return word;
+            } else {
+                const firstLetter = word[0]?.toUpperCase() || "";
+                const digits = (word.match(/\d+/g) || []).join("");
+                return firstLetter + digits;
+            }
+        })
+        .join("");
+};
+
+
+export const formatMatchDate = (date) => {
+  if (!date) return "-";
+
+  return moment(date).format("DD MMM YYYY");
 };
