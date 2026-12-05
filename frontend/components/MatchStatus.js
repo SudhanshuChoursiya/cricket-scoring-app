@@ -9,7 +9,7 @@ const MatchStatus = ({matchDetails}) => {
 
   return (
     <View>
-      <Text style={styles.match_status_text}>
+      <Text style={styles.match_status_text} numberOfLines={2}>
         {status}
       </Text>
     </View>

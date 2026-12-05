@@ -33,7 +33,7 @@ const styles = StyleSheet.create({
     fontSize: FONT_SIZES.xxl,
     color: "white",
     paddingHorizontal: normalize(13),
-    fontFamily: FONTS.bold,
+    fontFamily: FONTS.semiBold,
   },
 
   //match status

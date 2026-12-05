@@ -234,7 +234,7 @@ function TabNavigator() {
                 tabBarActiveTintColor: "#E21F26",
                 tabBarStyle: {
                     position: "absolute",
-                    height: normalizeVertical(60)
+                    height: normalizeVertical(55)
                 }
             }}
         >
@@ -246,7 +246,7 @@ function TabNavigator() {
                         <Text
                             style={{
                                 color,
-                                fontFamily: "ubuntuMedium",
+                                fontFamily: "interMedium",
                                 fontSize: normalize(16)
                             }}
                         >
@@ -266,7 +266,7 @@ function TabNavigator() {
                         <Text
                             style={{
                                 color,
-                                fontFamily: "ubuntuMedium",
+                                fontFamily: "interMedium",
                                 fontSize: normalize(16)
                             }}
                         >

@@ -203,7 +203,14 @@ const MatchSchema = new mongoose.Schema({
       enum: ["Win", "Tie", "Super Over", "Super Over Tie", "abandoned", null],
       default: null,
     },
+    winningTeamId: {
+      type: mongoose.Schema.Types.ObjectId,
+      ref: "Team",
+      default: null,
+    },
+    
     winningTeam: { type: String, default: null },
+
     winningMargin: { type: String, default: null },
   },
 
